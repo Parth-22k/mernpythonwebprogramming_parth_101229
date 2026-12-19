@@ -1,0 +1,19 @@
+// Higher Order functions
+// A function that accepts another function in to its parameter
+// OR
+// a function that returns an function is called as higher order function
+function higherOrderFunction(fn) {
+  fn()
+}
+function f1() {
+  console.log("Executing first function")
+}
+function f2() {
+  console.log("Executing second function")
+}
+function f3() {
+  console.log("Executing third function")
+}
+higherOrderFunction(f1)
+higherOrderFunction(f2)
+higherOrderFunction(f3)
